@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>To-Do List | Usha</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="usha-todo-app">
+      <h1 class="usha-todo-title">My Tasks</h1>
+
+      <form class="usha-todo-form" id="todo-form">
+        <input
+          class="usha-todo-input"
+          id="todo-input"
+          type="text"
+          placeholder="What do you need to do?"
+          aria-label="New task"
+          autocomplete="off"
+        />
+        <button class="usha-todo-add" type="submit">Add</button>
+      </form>
+
+      <div class="usha-todo-filters" id="todo-filters">
+        <button
+          class="usha-todo-filter usha-todo-active"
+          type="button"
+          data-filter="all"
+        >
+          All
+        </button>
+        <button class="usha-todo-filter" type="button" data-filter="active">
+          Active
+        </button>
+        <button class="usha-todo-filter" type="button" data-filter="done">
+          Done
+        </button>
+      </div>
+
+      <ul class="usha-todo-list" id="todo-list"></ul>
+
+      <div class="usha-todo-footer">
+        <p class="usha-todo-count" id="todo-count"></p>
+        <button class="usha-todo-clear" id="todo-clear" type="button">
+          Clear completed
+        </button>
+      </div>
+    </main>
+  </body>
+</html>
